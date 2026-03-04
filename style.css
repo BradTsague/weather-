@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-image: url("https://images.ctfassets.net/hrltx12pl8hq/28ECAQiPJZ78hxatLTa7Ts/2f695d869736ae3b0de3e56ceaca3958/free-nature-images.jpg?fit=fill&w=1200&h=630");
+    background-size: cover;
+    background-attachment: fixed;
+    color : white;
+}
+
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+
+input[type="text"] {
+    padding: 12px;
+    width: 280px;
+    border: none;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    font-size: 1rem;
+    outline: none;
+}
+
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 12px;
+    background-color: white;
+    color: #333;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: #f1f1f1;
+    transform: translateY(-2px);
+}
+
+
+.lol {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; 
+    padding: 30px;
+    border-radius: 20px;
+    margin: 20px;
+    width: 380px;
+    gap: 20px;
+
+    
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+}
+
+
+.other-city {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 14px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    margin-top: 10px;
+    transition: 0.3s ease;
+}
+
+.other-city:hover {
+    transform: scale(1.03);
+}

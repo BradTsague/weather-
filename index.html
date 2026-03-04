@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/weather-icons/2.0.10/css/weather-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>weather</title>
+</head>
+<body>
+    <h1>weather app</h1>
+    <form class="weather">
+        <input type="text" name="city" placeholder="city name">
+        <button type="submit">get weather</button>
+    </form>
+    <div class="container">
+        <div class="lol">
+            <h2 id="cityName"> </h2>
+            <p id="temperature"> temperature </p>
+            <p id="weatherDescription"> weather description </p>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
